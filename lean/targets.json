@@ -9,5 +9,33 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261225-092338-1D6A-SunFifthPairUniqueIndices",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "f18b9b4142bb47aab43ebba3915a014ac15399ce975218a0c5575bead04a9d20",
+      "source": {
+        "revision": "98993cedbb5cb7fa196ae33ed89721e07f694982",
+        "path": "README.md",
+        "sha256": "383a89bb5229021ae384d622d81fa49d6af89fcd966e0efdec07170142c93919",
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, lines five and six, Conjecture one on singleton indices.",
+        "prior_credit": "Zhi-Wei Sun gave the table and the first conjecture. JeremyDevs formalized the counting rule. ordinarybob established scaling, and Cameron-Lyons and k-karthik-pai gave bounds in finite ranges. Smaran Reddy Damugatla reports a computational check of existence. For the odd case, accorneroluca separated existence from a second representation, crediting Deldor14. Genovia35 and walterreade divided the existence question into ranges. The two finite intervals have versions by survexman and evstki, and by KoaOkano and walterreade, respectively."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{5}.$$\n\nIf $r(n)=1$, must $n=0$ or $n=2^{4k+3}$ for some integer $k\\ge0$?",
+          "title": "Unique representations with denominator five",
+          "value": "The proposed necessary condition confines positive inputs with one tuple to a single geometric progression."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $n$，令 $r(n)$ 为满足下式的非负整数有序四元组 $(a,b,c,d)$ 的个数。\n$$n=a^4+b^2+\\frac{c^4+d^2}{5}.$$\n\n若 $r(n)=1$，是否必有 $n=0$ 或存在非负整数 $k$ 使 $n=2^{4k+3}$？",
+          "title": "分母为五时只有一种表示的下标",
+          "value": "这一必要条件把恰有一种表示的正整数限制在一条等比数列上。"
+        }
+      }
+    }
+  }
 }
