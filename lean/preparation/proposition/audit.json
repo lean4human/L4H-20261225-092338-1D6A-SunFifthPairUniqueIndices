@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A coordinate may equal zero; in particular the all-zero tuple is in the domain.",
+      "clause": "domain",
+      "conclusion": "Every admissible witness uses precisely the four coordinate domains of the source.",
+      "definitions": "Nat is the nonnegative integers, and the nested product records exactly four entries.",
+      "dependencies": "The encoding only needs natural numbers and ordered finite products.",
+      "hypotheses": "Nonnegativity is intrinsic to the type and does not invoke membership in a separate restricted subset.",
+      "nonvacuity": "The tuple of four zeros is admissible at n equals zero by direct substitution.",
+      "quantifiers": "The tuple has four natural-number coordinates for each fixed natural index n.",
+      "scope_and_credit": "The unweighted formula is from Sun's A349945, revision 35, line 5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The two equal squares in the representation at eight occupy different positions.",
+      "clause": "order",
+      "conclusion": "Each ordered representation is a single tuple, even when some entries coincide.",
+      "definitions": "The first and third positions have exponent four, and the second and fourth have exponent two.",
+      "dependencies": "Product projections preserve the original positions before natural arithmetic is performed.",
+      "hypotheses": "There is no ordering by magnitude, distinctness condition, or quotient by permutations.",
+      "nonvacuity": "The tuple zero, two, two, two represents eight and uses repeated entries.",
+      "quantifiers": "Each tuple is unpacked in the same order for every index and witness.",
+      "scope_and_credit": "The unweighted formula is from Sun's A349945, revision 35, line 5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero all four nonnegative powered terms must vanish, so every coordinate is zero.",
+      "clause": "identity",
+      "conclusion": "The natural-number equality is equivalent to the source rational equality without truncation.",
+      "definitions": "The equation multiplies the integral index and the first two terms by five.",
+      "dependencies": "Only natural addition, multiplication and powers are needed; rational division is represented by the equivalent equality.",
+      "hypotheses": "Since five is positive, clearing the denominator preserves equality and forces divisibility of the numerator.",
+      "nonvacuity": "At eight the first pair contributes four and the last two contribute twenty divided by five.",
+      "quantifiers": "The relation is tested at the given index for each ordered tuple under consideration.",
+      "scope_and_credit": "The unweighted formula is from Sun's A349945, revision 35, line 5.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At index zero the all-zero tuple exists and nonnegativity forces all coordinates to vanish.",
+      "clause": "exists",
+      "conclusion": "Existence together with the companion universal clause characterizes cardinality one.",
+      "definitions": "A witness consists of four natural coordinates satisfying the cleared equation.",
+      "dependencies": "Uses the natural representation relation and finiteness of the corresponding set.",
+      "hypotheses": "Admissibility of the witness is explicit, so an empty set cannot satisfy the antecedent.",
+      "nonvacuity": "The unique witness at eight is zero, two, two, two, as checked separately.",
+      "quantifiers": "The antecedent requires some representation and tests uniqueness of that same witness.",
+      "scope_and_credit": "The existence part of count one is implicit in Sun's singleton count in line 6.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "If an index had no representations the equality test alone could be vacuous; the antecedent also requires t.",
+      "clause": "only",
+      "conclusion": "Every admissible tuple equals t, giving at most one and hence with existence exactly one.",
+      "definitions": "Equality identifies four ordered coordinates and is not equality merely of total values.",
+      "dependencies": "Uses equality of natural tuples and the checked arithmetic admissibility predicate.",
+      "hypotheses": "The same index n and the existence of the admissible witness t are retained.",
+      "nonvacuity": "There is exactly one tuple at zero, so the combined antecedent has a genuine instance.",
+      "quantifiers": "Every candidate tuple u is universally quantified, and only its admissible instances must equal t.",
+      "scope_and_credit": "Sun's phrase count one in line 6 requires all other representations to be identical.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Every representation of zero has all four coordinates zero.",
+      "clause": "zero",
+      "conclusion": "At a singleton index the conclusion allows zero as well as the positive power family.",
+      "definitions": "Zero refers to the index, not to a requirement that some coordinate of a positive representation vanish.",
+      "dependencies": "Natural-number equality and the disjunction link the zero case to the separate power case.",
+      "hypotheses": "The premise of a unique admissible representation applies before taking either disjunct.",
+      "nonvacuity": "The all-zero tuple verifies that the zero branch is actually realized.",
+      "quantifiers": "The outer quantifier is over n and the zero case is a disjunction in the conclusion.",
+      "scope_and_credit": "The exception zero is explicitly listed in Sun's first conjecture, line 6.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At k equal to zero the exponent is three and the index is eight.",
+      "clause": "scale",
+      "conclusion": "Every positive singleton index is required to be a member of this specific progression.",
+      "definitions": "The positive family is two raised to four times k plus three.",
+      "dependencies": "Natural exponentiation and addition express the source family literally.",
+      "hypotheses": "A positive singleton index must use this disjunct because equality to zero cannot hold.",
+      "nonvacuity": "The first two members eight and one hundred twenty-eight were checked as singleton indices.",
+      "quantifiers": "The exponent formula is evaluated for the natural k supplied by the existential disjunct.",
+      "scope_and_credit": "Sun's only-for wording in line 6 is this necessary condition, without the converse.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The witness k equal to zero gives the first positive allowed index eight.",
+      "clause": "powers",
+      "conclusion": "The existential index certifies membership in the source power family.",
+      "definitions": "Nat encodes the indices zero, one, two and all subsequent nonnegative integers.",
+      "dependencies": "The dependent arithmetic only uses natural variables, exponentiation and equality.",
+      "hypotheses": "No negative exponent and no finite upper bound on k are introduced.",
+      "nonvacuity": "For one hundred twenty-eight the witness k equal to one gives exponent seven.",
+      "quantifiers": "A natural k may be chosen in the positive conclusion depending on the singleton index.",
+      "scope_and_credit": "The explicit k range is from line 6 of Sun's fixed edition.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "976e66d81c88a5b9926b92b5bb23676b24e6c08eeac0d94c8a835c438ecd7191",
+  "repository": "lean4human/L4H-20261225-092338-1D6A-SunFifthPairUniqueIndices",
+  "reviewer_operation": "site-review-XYrX2wZwlgwb9c3eGcb_NxJCeN9BFgnTZ6ZcW0YtGL0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Revision 35, lines 5 through 6, asks whether a unique ordered representation implies zero or a power of two with exponent four k plus three. Existence and a universal comparison against the same witness capture exact cardinality one, and the Lean implication retains the source direction.",
+  "source_digest": "383a89bb5229021ae384d622d81fa49d6af89fcd966e0efdec07170142c93919",
+  "target_id": "proposition"
+}

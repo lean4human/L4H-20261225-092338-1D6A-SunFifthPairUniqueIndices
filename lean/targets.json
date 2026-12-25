@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "f18b9b4142bb47aab43ebba3915a014ac15399ce975218a0c5575bead04a9d20",
-      "source": {
-        "revision": "98993cedbb5cb7fa196ae33ed89721e07f694982",
-        "path": "README.md",
-        "sha256": "383a89bb5229021ae384d622d81fa49d6af89fcd966e0efdec07170142c93919",
-        "authors": [
-          "Zhi-Wei Sun"
-        ],
-        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, lines five and six, Conjecture one on singleton indices.",
-        "prior_credit": "Zhi-Wei Sun gave the table and the first conjecture. JeremyDevs formalized the counting rule. ordinarybob established scaling, and Cameron-Lyons and k-karthik-pai gave bounds in finite ranges. Smaran Reddy Damugatla reports a computational check of existence. For the odd case, accorneroluca separated existence from a second representation, crediting Deldor14. Genovia35 and walterreade divided the existence question into ranges. The two finite intervals have versions by survexman and evstki, and by KoaOkano and walterreade, respectively."
-      },
       "reading": {
         "en": {
           "statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{5}.$$\n\nIf $r(n)=1$, must $n=0$ or $n=2^{4k+3}$ for some integer $k\\ge0$?",
@@ -35,7 +23,43 @@
           "title": "分母为五时只有一种表示的下标",
           "value": "这一必要条件把恰有一种表示的正整数限制在一条等比数列上。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Zero is listed separately. The exponent may be zero. Only a necessary condition is asked for.",
+        "correspondence": {
+          "conclusion": "The input is zero or eight times a nonnegative power of sixteen.",
+          "correspondence": "Multiplication by the specified positive denominator enforces exact division. A witness and equality of every admissible tuple to this witness express uniqueness. The conclusion is the disjunction in the source. It imposes no converse.",
+          "definitions": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+          "hypotheses": "A nonnegative integer with precisely one admissible tuple.",
+          "reviewer": "site-review-XYrX2wZwlgwb9c3eGcb_NxJCeN9BFgnTZ6ZcW0YtGL0",
+          "scope": "Zero is listed separately. The exponent may be zero. Only a necessary condition is asked for.",
+          "source_statement": "For each nonnegative integer $n$, let $r(n)$ count the ordered quadruples $(a,b,c,d)$ of nonnegative integers satisfying\n$$n=a^4+b^2+\\frac{c^4+d^2}{5}.$$\n\nIf $r(n)=1$, must $n=0$ or $n=2^{4k+3}$ for some integer $k\\ge0$?"
+        },
+        "dependencies": "Natural number arithmetic, powers, ordered tuples and lists.",
+        "domains": "The index and all four coordinates are nonnegative integers. Tuples are ordered and repetitions are allowed.",
+        "evidence": {
+          "audit_sha256": "ab5794bd8db7974ddbb3f02b5fb78e71752475d61aaa13df3efeacbd7b6b3814",
+          "owner_pull_request": 1,
+          "proposal_sha256": "976e66d81c88a5b9926b92b5bb23676b24e6c08eeac0d94c8a835c438ecd7191"
+        },
+        "nonvacuity": "Four zeros give the only tuple at zero. The input eight has a unique tuple with first coordinate zero and the other three equal to two.",
+        "preparer": "site-publication-98993cedbb5cb7fa196ae33ed89721e07f694982",
+        "reviewer": "site-review-XYrX2wZwlgwb9c3eGcb_NxJCeN9BFgnTZ6ZcW0YtGL0",
+        "source_sha256": "383a89bb5229021ae384d622d81fa49d6af89fcd966e0efdec07170142c93919",
+        "target_digest": "f18b9b4142bb47aab43ebba3915a014ac15399ce975218a0c5575bead04a9d20"
+      },
+      "source": {
+        "authors": [
+          "Zhi-Wei Sun"
+        ],
+        "locator": "Zhi-Wei Sun, OEIS A349945, revision thirty-five, lines five and six, Conjecture one on singleton indices.",
+        "path": "README.md",
+        "prior_credit": "Zhi-Wei Sun gave the table and the first conjecture. JeremyDevs formalized the counting rule. ordinarybob established scaling, and Cameron-Lyons and k-karthik-pai gave bounds in finite ranges. Smaran Reddy Damugatla reports a computational check of existence. For the odd case, accorneroluca separated existence from a second representation, crediting Deldor14. Genovia35 and walterreade divided the existence question into ranges. The two finite intervals have versions by survexman and evstki, and by KoaOkano and walterreade, respectively.",
+        "revision": "98993cedbb5cb7fa196ae33ed89721e07f694982",
+        "sha256": "383a89bb5229021ae384d622d81fa49d6af89fcd966e0efdec07170142c93919"
+      },
+      "state": "ready",
+      "target_digest": "f18b9b4142bb47aab43ebba3915a014ac15399ce975218a0c5575bead04a9d20"
     }
   }
 }
